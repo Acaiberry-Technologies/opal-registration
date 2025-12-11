@@ -238,7 +238,7 @@
   "TOOLTIP": {
     "EMAILINSTRUCTION": "Your email address will be used as your username when accessing your MyCareX account.",
     "PASSWORDFORMAT": "Your password should be at least 10 characters long and should contain at least one number, one capital letter, one lower-case letter and one special character.",
-    "REGISTRATIONCODE": "Your registration code is a 12-digit code provided by your clinical team at a participating Quebec healthcare institution.",
+    "REGISTRATIONCODE": "Your registration code is a 12-digit code provided by your clinical team at a participating healthcare institution.",
     "PATIENTID_TITLE1": "Enter the patient's MRN or RAMQ number. The MRN is found on the hospital card. The RAMQ number is found on the provincial health care card.",
     "PATIENTID_TITLE2": " or ",
     "PATIENTID_TITLE3": " number",
