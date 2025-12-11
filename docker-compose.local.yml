@@ -1,0 +1,18 @@
+# SPDX-FileCopyrightText: Copyright (C) 2021 Opal Health Informatics Group at the Research Institute of the McGill University Health Centre <john.kildea@mcgill.ca>
+#
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+# Local development override - use HTTP only without SSL certificates
+
+services:
+  nginx:
+    build:
+      context: ./nginx
+      args:
+        NGINX_CONF: nginx_local.conf
+      dockerfile: Dockerfile
+    ports:
+      - 80:80
+    volumes:
+      # Remove SSL certificate mounts for local development
+      - /var/www/.well-known/acme-challenge:/var/www/.well-known/acme-challenge

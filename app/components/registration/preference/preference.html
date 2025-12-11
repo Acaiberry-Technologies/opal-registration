@@ -59,6 +59,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
         </div>
     </div>
 
+    <!--Preferred language dropdown-->
     <div class="form-row mb-2 mt-3">
         <div class="form-group col-md-6 col-sm-12">
             <label for="language" class="font-weight-bold text-muted pr-1">{{'PREFERENCE.FIELDNAMES.LANGUAGE' | translate}}</label>
@@ -68,11 +69,11 @@ SPDX-License-Identifier: AGPL-3.0-or-later
                            'is-valid':(vm.formData.languageFormat.status == 'valid')}"
                     tabindex="3" required>
 
-                <option value="">{{'PREFERENCE.FIELDNAMES.LANGUAGEDROPDOWNDEAFULT' | translate}}</option>
-                <option ng-repeat="language in vm.formData.languageList[vm.formData.selectedLanguage]" value="{{language.code}}">{{language.name}}</option>
+                <option value="en">English</option>
+                <!-- <option ng-repeat="language in vm.formData.languageList[vm.formData.selectedLanguage]" value="{{language.code}}">{{language.name}}</option> -->
             </select>
 
-            <!--Display error if user didn't select language-->
+            <!-- Display error if user didn't select language -->
             <div ng-show="vm.formData.languageFormat.status == 'invalid'">
                 <small class="text-danger font-weight-bold">{{vm.formData.languageFormat.message}}</small>
             </div>
